@@ -1,0 +1,19 @@
+## Dependencies
+node_modules
+
+## Lock file(s)
+package-lock.json
+
+## Firebase
+server/config/serviceAccountKey.json
+
+## Env file
+.env
+node_modules/
+frontend/node_modules/
+.env
+frontend/.env
+server/config/serviceAccountKey.json
+server/config/*firebase-adminsdk*.json
+build/
+frontend/build/

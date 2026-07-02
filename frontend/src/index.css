@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    min-height: 100%;
+  }
+
+  body {
+    min-height: 100vh;
+    @apply text-slate-900 antialiased dark:text-slate-100;
+    background:
+      radial-gradient(circle at 15% 10%, rgba(34, 197, 94, 0.22), transparent 28%),
+      radial-gradient(circle at 85% 5%, rgba(20, 184, 166, 0.18), transparent 30%),
+      linear-gradient(180deg, #e9f8ef 0%, #d8f3e4 48%, #f2fff8 100%);
+  }
+
+  .dark body {
+    background:
+      radial-gradient(circle at 15% 10%, rgba(34, 197, 94, 0.18), transparent 30%),
+      radial-gradient(circle at 85% 5%, rgba(20, 184, 166, 0.14), transparent 32%),
+      linear-gradient(180deg, #06281f 0%, #0b3b2e 46%, #0f241d 100%);
+  }
+}
+
+.emoji-picker-react {
+  @apply bg-white dark:bg-gray-800
+  }
+
+  .emoji-picker-react .emoji-search {
+    @apply dark:bg-gray-800  dark:text-white dark:border-gray-700 dark:focus:border-sky-500
+    }
+  
+    .emoji-picker-react .emoji-categories  {
+      @apply dark:bg-gray-800;
+      }
+
+      .emoji-picker-react .emoji-scroll-wrapper::-webkit-scrollbar {
+        @apply dark:bg-gray-800 w-5
+      }
+
+      .emoji-picker-react .emoji-categories button  {
+        @apply contrast-0
+        }
+
+      .emoji-picker-react .emoji-scroll-wrapper .emoji-group::before {
+        @apply dark:bg-gray-800  dark:text-white
+      }
